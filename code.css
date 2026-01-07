@@ -7,6 +7,8 @@
 h1{
     text-align: center;
     justify-content: center;
+    align-items: center;
+        margin-top: 100px;
 }
 
     body{
@@ -14,7 +16,7 @@ h1{
         text-align: center;
     }
     .container{
-        margin-top: 15px;
+        margin-top: 25px;
         height: 70%vh;
         
         display: flex;
@@ -62,9 +64,10 @@ h1{
     p{
         color:#ffffc7; 
         font-size: 5vmin;
+        margin-top: 7px;
     }
     .msg{
-        height: 20vmin;
+        height: 5vmin;
     }
     .hide{
         display: none;

@@ -30,7 +30,7 @@ boxes.forEach((box) => {
 
 // Function to display winner message
 const showWinner = (winner) => {
-    msg.innerText = `Mubarak ho! Winner hain ${winner}`;
+    msg.innerText = `Congratulations ! Winner is ${winner}`;
     msgcntr.classList.remove("hide"); 
 };
 
